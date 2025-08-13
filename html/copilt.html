@@ -1,0 +1,91 @@
+<html>
+<head>
+    <title>Welcome Page</title>
+    <style>
+        .wecome {
+            width: 1000px;
+            height: 600px;
+            background-color: #f0ec12;
+        }
+        .row {
+            width: 1000px;
+            height: 100px;
+            background-color: #959587;
+            font-size: 30px;
+            text-transform: capitalize;
+            color: red;
+            text-align: center;
+        }
+        .row2 {
+            display: flex; /* Use flexbox for layout */
+            width: 1000px;
+            height: 40px;
+            background-color: #06d0c3;
+            justify-content: space-around; /* Distribute space evenly */
+            align-items: center; /* Center items vertically */
+        }
+        .row2 div {
+            flex: 1; /* Equal width for all items */
+            text-align: center;
+            font-size: 20px;
+            color: #000;
+            line-height: 40px; /* Vertically center text */
+        }
+        .row22 { background-color: #9b9ca3; }
+        .row23 { background-color: #d00693; }
+        .row24 { background-color: #d00649; }
+        .row25 { background-color: #d00693; }
+        .row26 { background-color: #06d035; }
+        .row3 {
+            display: flex; /* Use flexbox for layout */
+            width: 1000px;
+            height: 200px;
+            background-color: #32e2bf;
+        }
+        .row31 {
+            width: 250px;
+            height: 200px;
+            background-color: #d2d059;
+            color: #32e2bf;
+        }
+        .row31 div {
+            flex: none; /* Prevent flexbox behavior */
+            width: 100%; /* Full width inside row31 */
+            text-align: center;
+            font-size: 20px;
+            color: #000;
+            line-height: 40px;
+        }
+        .row32 {
+            width: 750px;
+            height: 200px;
+            background-color: #09e36f;
+        }
+    </style>
+</head>
+<body>
+    <div class="wecome">
+        <div class="row">
+            <h1>Welcome to Our Website!</h1>
+        </div>
+        <div class="row2">
+            <div class="row22">Home</div>
+            <div class="row23">Contant</div>
+            <div class="row24">View</div>
+            <div class="row25">Record</div>
+            <div class="row26">List</div>
+        </div>
+        <div class="row3">
+            <div class="row31">
+                <div class="row22">Home</div>
+                <div class="row23">Contant</div>
+                <div class="row24">View</div>
+                <div class="row25">Record</div>
+                <div class="row26">List</div>
+            </div>
+            <div class="row32"></div>
+        </div>
+    </div>
+</body>
+</html>
+
